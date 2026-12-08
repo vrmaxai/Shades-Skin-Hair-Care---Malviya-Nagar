@@ -56,8 +56,8 @@ const CLIENT_CONFIG = {
   mapsDirectionUrl:
     "https://www.google.com/maps/search/?api=1&query=Shades+Skin+and+Hair+Care+Crystal+Court+Mall+Malviya+Nagar+Jaipur+302017",
   // 8 Quick Actions (Kisi bhi link ko khali "" rakhne par uska button apne aap hide ho jayega)
-  instagramUrl: "https://www.instagram.com/shadesskinandhaircare",
-  facebookUrl: "",
+  instagramUrl: "https://www.instagram.com/shadesmalviyanagar?cnvx=MW8xaXdpaWMyMDd4Zg==",
+  facebookUrl: "https://www.facebook.com/share/1ARiJhDJuM/",
   websiteUrl: "https://shades-skin-570947.grexa.site/",
   googlePageUrl:
     "https://www.google.com/maps/place/?q=place_id:ChIJu8YwtWO3bTkRfSkHHSPwXEc",
